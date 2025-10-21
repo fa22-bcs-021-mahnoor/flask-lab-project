@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Flask Lab Project</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <h1>Welcome to Flask Lab Project</h1>
+    <form action="/data" method="POST">
+        <input type="text" name="name" placeholder="Enter your name" required>
+        <button type="submit">Send</button>
+    </form>
+</body>
+</html>
